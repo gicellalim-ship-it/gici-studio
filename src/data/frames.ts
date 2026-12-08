@@ -23,7 +23,7 @@ export const SATU_MEJA_FRAMES: FrameConfig[] = [
   { id: 'satu-2-3', name: 'Club dots', image: '/assets/frames/satu-meja-club/2-3.png', photos: 3, slots: [rect(57, 155, 477, 486), rect(57, 664, 477, 486), rect(57, 1171, 477, 485)] },
   { id: 'satu-3-3', name: 'Club 03', image: '/assets/frames/satu-meja-club/3-3.png', photos: 3, slots: [rect(57, 120, 476, 395), rect(57, 532, 476, 395), rect(57, 943, 476, 395)] },
   { id: 'satu-4-2', name: 'Club 04', image: '/assets/frames/satu-meja-club/4-2.png', photos: 3, slots: [rect(57, 119, 477, 396), rect(57, 532, 477, 395), rect(57, 943, 477, 396)] },
-  { id: 'satu-5-3', name: 'Club 05', image: '/assets/frames/satu-meja-club/5-3.png', photos: 3, slots: [rect(57, 120, 476, 395), rect(57, 532, 476, 395), rect(57, 943, 476, 395)] },
+  { id: 'satu-5-3', name: 'A Very Merry Art Date', image: '/assets/frames/satu-meja-club/5-3.png', photos: 3, slots: [rect(57, 120, 476, 395), rect(57, 532, 476, 395), rect(57, 943, 476, 395)] },
   { id: 'satu-6-3', name: 'Club 06', image: '/assets/frames/satu-meja-club/6-3.png', photos: 3, slots: [rect(57, 502, 477, 352), rect(57, 913, 477, 352), rect(57, 1327, 477, 352)] },
   { id: 'satu-7-3', name: 'Merry lace', image: '/assets/frames/satu-meja-club/7-3.png', photos: 3, slots: [rect(75, 208, 442, 283), rect(77, 620, 440, 282), rect(77, 1022, 440, 283)] },
 ];
